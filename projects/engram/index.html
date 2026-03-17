@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Engram Nexus project page for verifiable memory lineage, interactive knowledge graphs, chronological decision trails, and read-only SQLite recall."
+    />
+    <title>Engram Nexus | Aether Labs Studio</title>
+    <link rel="stylesheet" href="../../css/variables.css?v=20260308a" />
+    <link rel="stylesheet" href="../../css/layout.css?v=20260308a" />
+    <link rel="canonical" href="https://aetherlabsstudio.com/projects/engram/" />
+    <link rel="alternate" hreflang="en" href="https://aetherlabsstudio.com/projects/engram/" />
+    <link rel="alternate" hreflang="es" href="https://aetherlabsstudio.com/es/projects/engram/" />
+    <link rel="stylesheet" href="../../css/components.css?v=20260316a" />
+    <link rel="icon" type="image/svg+xml" href="../../assets/img/favicon.svg?v=20260308a" />
+    <script src="../../js/nav.js?v=20260317b" defer></script>
+    <script src="../../js/animations.js?v=20260317c" defer></script>
+    <script src="../../js/app.js?v=20260308a" defer></script>
+  </head>
+  <body data-site-root="../../" data-project="engram" data-locale="en" data-locales="en,es" data-page-path="projects/engram/index.html">
+    <div class="page-shell project-hero" data-page-shell>
+      <main class="page-main project-layout" id="main-content">
+        <section class="project-overview shell-panel" id="overview">
+          <p class="eyebrow">Project / Engram Nexus</p>
+          <div class="project-head__row">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><ellipse cx="12" cy="6" rx="7" ry="3"></ellipse><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"></path><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"></path></svg>
+            </span>
+            <h1 class="project-title">Verifiable Memory Graphs</h1>
+          </div>
+          <p class="project-copy">
+            Engram Nexus makes the developer's brain visible by turning local Engram observations into an interactive
+            force-directed Knowledge Graph with traceable authorship, project clustering, and chronological recall.
+          </p>
+          <p class="project-copy">
+            Every decision, bug fix, pattern, and session summary remains explorable through read-only SQLite access, so
+            teams can inspect why knowledge exists instead of trusting a black-box memory layer.
+          </p>
+          <div class="project-meta">
+            <span class="tag">Interactive Knowledge Graph</span>
+            <span class="tag">Verifiable Lineage</span>
+            <span class="tag">SQLite FTS5</span>
+            <span class="tag">Read-Only Access</span>
+          </div>
+          <div class="visual-frame">
+            <div class="visual-frame__head">
+              <p class="kicker">Two-Tier Hub-and-Spoke Topology</p>
+              <span class="visual-frame__status">SOMA root / project domains / pulsing observation spokes</span>
+            </div>
+            <canvas id="engram-canvas" class="project-visual" aria-label="Animated Engram memory topology"></canvas>
+          </div>
+        </section>
+
+        <section class="content-panel" id="lineage">
+          <div class="section-head">
+            <div class="section-head__row">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M2 12s4-6 10-6 10 6 10 6-4 6-10 6-10-6-10-6Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg>
+              </span>
+              <div class="section-title-wrap">
+                <p class="eyebrow">Verifiable Lineage of Knowledge</p>
+                <h2>Every memory node exposes where it came from, what it means, and when it mattered</h2>
+                <p class="section-copy">
+                  Engram Nexus renders technical observations as visible evidence: projects form clusters, observation types
+                  stay color-coded, and the details panel preserves title, type, project, origin, timestamp, and full
+                  content so enterprise teams can audit context instead of guessing at it.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="metric-grid">
+            <article class="metric">
+              <span class="metric__label">Primary Surface</span>
+              <strong class="metric__value">Force-Directed Graph</strong>
+            </article>
+            <article class="metric">
+              <span class="metric__label">Evidence Model</span>
+              <strong class="metric__value">Typed Observations</strong>
+            </article>
+            <article class="metric">
+              <span class="metric__label">Enterprise Outcome</span>
+              <strong class="metric__value">Auditable Recall</strong>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-panel" id="topology">
+          <div class="section-head">
+            <div class="section-head__row">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M4 12h4"></path><path d="M16 12h4"></path><path d="M12 4v4"></path><path d="M12 16v4"></path><circle cx="12" cy="12" r="4"></circle><circle cx="4" cy="12" r="2"></circle><circle cx="20" cy="12" r="2"></circle><circle cx="12" cy="4" r="2"></circle><circle cx="12" cy="20" r="2"></circle></svg>
+              </span>
+              <div class="section-title-wrap">
+                <p class="eyebrow">Anti-Hairball Topology</p>
+                <h2>The two-tier hub-and-spoke model stays readable because SOMA anchors the whole memory field</h2>
+                <p class="section-copy">
+                  The graph avoids visual entropy by enforcing a two-tier hub-and-spoke topology: SOMA acts as the root
+                  node, every project branches directly from SOMA, and every observation branches directly from its project.
+                  The result is O(N) linking instead of the hairball edge explosion that makes most knowledge graphs unusable
+                  at scale.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4"></circle><path d="M12 4v4"></path><path d="M12 16v4"></path><path d="M4 12h4"></path><path d="M16 12h4"></path></svg>
+                </span>
+              <h3>SOMA Root Node</h3>
+              </div>
+              <p>The central anchor gives the graph one stable origin point, making the overall knowledge system legible on first load.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M12 4v5"></path><path d="M8 12h8"></path><path d="M6 18h12"></path></svg>
+                </span>
+              <h3>Project Super-Nodes</h3>
+              </div>
+              <p>Each project becomes a direct child of SOMA, creating clear enterprise domains instead of cross-wired graph clutter.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M12 6v5"></path><path d="M7 18h10"></path><path d="M5 12h14"></path></svg>
+                </span>
+              <h3>Observation Spokes</h3>
+              </div>
+              <p>Decisions, learnings, bug fixes, and session summaries hang from their project node, preserving locality without adding synthetic database noise.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-panel" id="trail">
+          <div class="section-head">
+            <div class="section-head__row">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M12 8v5l3 2"></path><circle cx="12" cy="12" r="8"></circle></svg>
+              </span>
+              <div class="section-title-wrap">
+                <p class="eyebrow">Knowledge Trail / Time Machine</p>
+                <h2>Chronological decision threads reveal how a system evolved across sessions, topics, and authors</h2>
+                <p class="section-copy">
+                  Selecting a node can pivot the interface from spatial graph exploration into a top-down historical view.
+                  Trails group observations by <code>topic_key</code> or <code>session_id</code>, exposing the exact
+                  sequence of architectural choices, bug-fix iterations, and implementation reasoning behind a result.
+                </p>
+              </div>
+            </div>
+          </div>
+          <ul class="system-list">
+            <li>
+              <span class="list-label"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6h12"></path><path d="M6 12h8"></path><path d="M6 18h12"></path></svg>Decision Threading</span>
+              <span>Related observations can be replayed as one navigable timeline instead of isolated memory fragments.</span>
+            </li>
+            <li>
+              <span class="list-label"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 7h8"></path><path d="M8 12h8"></path><path d="M8 17h8"></path><path d="M5 4h14v16H5z"></path></svg>Cross-Session Continuity</span>
+              <span>The same topic can be traced across multiple work sessions without losing chronology.</span>
+            </li>
+            <li>
+              <span class="list-label"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 9h8"></path><path d="M9 13h8"></path><path d="M7 5h10v14H7z"></path><path d="M5 7v12"></path></svg>Copy Entire Trail</span>
+              <span>Decision history can be exported as markdown-ready context for design docs, audits, or AI handoffs.</span>
+            </li>
+            <li>
+              <span class="list-label"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8v5l3 2"></path><circle cx="12" cy="12" r="8"></circle><path d="M8 4 5 7"></path></svg>Time-Machine Recall</span>
+              <span>Teams can inspect not just the final answer, but the path the organization took to arrive there.</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="content-panel" id="modes">
+          <div class="section-head">
+            <div class="section-head__row">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M4 6h7v5H4z"></path><path d="M13 6h7v5h-7z"></path><path d="M4 13h16v5H4z"></path></svg>
+              </span>
+              <div class="section-title-wrap">
+                <p class="eyebrow">List View Mode</p>
+                <h2>Operators can swap the graph for a chronological flat list without changing the underlying query model</h2>
+                <p class="section-copy">
+                  Engram Nexus is not locked into one visualization. A single toolbar toggle flips between the force-directed
+                  graph and a flat chronological list, while search, date range, type filters, and project focus remain
+                  consistent in both modes. Each list row includes a project pill that can immediately activate focus mode.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M4 6h7v5H4z"></path><path d="M13 6h7v5h-7z"></path><path d="M4 13h16v5H4z"></path></svg>
+                </span>
+                <h3>Graph/List Parity</h3>
+              </div>
+              <p>Users can move from topology view to ordered list view instantly without losing active filters or context.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M4 12s4-6 10-6 10 6 10 6-4 6-10 6-10-6-10-6Z"></path><circle cx="12" cy="12" r="2.5"></circle><path d="M12 3v3"></path></svg>
+                </span>
+                <h3>Project Focus Pill</h3>
+              </div>
+              <p>Every list row can pivot directly into project focus mode, isolating one domain without rebuilding the retrieval pipeline.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M7 7h10"></path><path d="M7 12h10"></path><path d="M7 17h10"></path><path d="M5 4h14v16H5z"></path></svg>
+                </span>
+                <h3>Default View Memory</h3>
+              </div>
+              <p>The preferred launch mode can be saved so the extension opens in either graph or list view based on operator workflow.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-panel" id="performance">
+          <div class="section-head">
+            <div class="section-head__row">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><ellipse cx="12" cy="6" rx="7" ry="3"></ellipse><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"></path><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"></path></svg>
+              </span>
+              <div class="section-title-wrap">
+                <p class="eyebrow">Performance &amp; Safety</p>
+                <h2>Zero Frontend Data Filtering keeps the UI thin while SQLite FTS5 does the real retrieval work</h2>
+                <p class="section-copy">
+                  Engram Nexus treats the webview as a rendering surface, not a query engine. Search, date ranges, type
+                  filters, and project focus are resolved in SQL before data reaches the interface, preserving predictable
+                  performance while keeping the browser layer simple and auditable.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><circle cx="11" cy="11" r="5"></circle><path d="m15 15 4 4"></path></svg>
+                </span>
+              <h3>SQLite FTS5 Search</h3>
+              </div>
+              <p>Full-text retrieval runs in the backend for instant recall across observation content, with a <code>LIKE</code> fallback path when FTS5 is unavailable.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M5 7h14"></path><path d="M5 12h14"></path><path d="M5 17h14"></path><path d="M9 7v10"></path></svg>
+                </span>
+              <h3>Zero Frontend Filtering</h3>
+              </div>
+              <p>The UI never performs heavy client-side filtering, so behavior remains deterministic even as the knowledge base grows.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M7 11V8a5 5 0 0 1 10 0v3"></path><rect x="5" y="11" width="14" height="9"></rect><path d="M12 15v2"></path></svg>
+                </span>
+              <h3>Read-Only Database Access</h3>
+              </div>
+              <p>The database connection is opened read-only, eliminating write risk, migration drift, and accidental corruption of agent memory.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-panel" id="filters">
+          <div class="section-head">
+            <div class="section-head__row">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M4 6h16"></path><path d="M7 12h10"></path><path d="M10 18h4"></path></svg>
+              </span>
+              <div class="section-title-wrap">
+                <p class="eyebrow">Advanced Filtering</p>
+                <h2>FTS5 search, date ranges, type filters, and focus mode stack together before the webview ever renders</h2>
+                <p class="section-copy">
+                  Nexus resolves filter composition in SQL, not in React. That means full-text search, observation type,
+                  calendar windows, collapse state, and project focus can be combined without turning the browser layer
+                  into a second query engine. Operators get fast recall with one authoritative backend filter pipeline.
+                </p>
+              </div>
+            </div>
+          </div>
+          <ul class="system-list">
+            <li>
+              <span class="list-label"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="5"></circle><path d="m15 15 4 4"></path></svg>FTS5 Search Layer</span>
+              <span>Full-text search spans titles and observation content with a backend fallback when FTS5 is unavailable.</span>
+            </li>
+            <li>
+              <span class="list-label"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15"></rect><path d="M8 3v4"></path><path d="M16 3v4"></path><path d="M4 10h16"></path></svg>Date Range Filtering</span>
+              <span>Calendar windows constrain the knowledge graph to the exact operational period under investigation.</span>
+            </li>
+            <li>
+              <span class="list-label"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 7h14"></path><path d="M5 12h14"></path><path d="M5 17h14"></path><path d="M9 7v10"></path></svg>Type Isolation</span>
+              <span>Decisions, bug fixes, patterns, learnings, and session summaries can be isolated without mutating frontend graph data.</span>
+            </li>
+            <li>
+              <span class="list-label"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12s4-6 10-6 10 6 10 6-4 6-10 6-10-6-10-6Z"></path><circle cx="12" cy="12" r="2.5"></circle></svg>Project Focus Mode</span>
+              <span>One project can be elevated into the only visible domain so operators can debug a single memory perimeter without noise.</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="content-panel" id="enterprise">
+          <div class="section-head">
+            <div class="section-head__row">
+              <span class="icon-badge icon-badge--muted" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M4 12h4l2-3 4 10 2-4h4"></path><path d="M3 6h18"></path><path d="M3 18h18"></path></svg>
+              </span>
+              <div class="section-title-wrap">
+                <p class="eyebrow">Enterprise Readiness</p>
+                <h2>Built for teams that need visible reasoning, controllable recall, and zero-risk inspection of agent memory</h2>
+                <p class="section-copy">
+                  Engram Nexus gives engineering leaders an operational view of memory itself: a graph for situational
+                  awareness, a trail for chronology, SQL-backed retrieval for scale, and a strict read-only boundary for
+                  safety. It turns persistent AI memory from an opaque promise into something a human team can inspect,
+                  trust, and govern.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Developer Brain Visible</span>
+            <span class="tag">SOMA-Anchored Graph</span>
+            <span class="tag">Knowledge Trail</span>
+            <span class="tag">FTS5 Retrieval</span>
+            <span class="tag">Read-Only SQLite</span>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

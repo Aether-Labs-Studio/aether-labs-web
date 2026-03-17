@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="MCP Sentinel is the security control plane for MCP: start with Community Edition for inline zero-trust blocking and upgrade to Enterprise for bidirectional inspection, DLP redaction, and centralized governance."
+    />
+    <title>MCP Sentinel | Aether Labs Studio</title>
+    <link rel="canonical" href="https://aetherlabsstudio.com/projects/sentinel/" />
+    <link rel="alternate" hreflang="en" href="https://aetherlabsstudio.com/projects/sentinel/" />
+    <link rel="alternate" hreflang="es" href="https://aetherlabsstudio.com/es/projects/sentinel/" />
+    <link rel="stylesheet" href="../../css/variables.css?v=20260308a" />
+    <link rel="stylesheet" href="../../css/layout.css?v=20260308a" />
+    <link rel="stylesheet" href="../../css/components.css?v=20260316a" />
+    <link rel="icon" type="image/svg+xml" href="../../assets/img/favicon.svg?v=20260308a" />
+    <script src="../../js/nav.js?v=20260317b" defer></script>
+    <script src="../../js/animations.js?v=20260317c" defer></script>
+    <script src="../../js/app.js?v=20260308a" defer></script>
+  </head>
+  <body data-site-root="../../" data-project="sentinel" data-locale="en" data-locales="en,es" data-page-path="projects/sentinel/index.html">
+    <div class="page-shell project-hero" data-page-shell>
+      <main class="page-main project-layout" id="main-content">
+        <section class="project-overview shell-panel" id="overview">
+          <p class="eyebrow">Project / MCP Sentinel</p>
+          <div class="project-head__row">
+            <span class="icon-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" focusable="false"><path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6l-7-3Z"></path><path d="M8 12h8"></path><path d="M12 8v8"></path></svg>
+            </span>
+            <h1 class="project-title">The Security Control Plane for MCP Tool Execution</h1>
+          </div>
+          <p class="project-copy">
+            MCP Sentinel is not another MCP server. It is the zero-trust security boundary that sits between MCP clients
+            and MCP servers, turning raw tool traffic into an enforceable, observable, auditable control surface.
+          </p>
+          <p class="project-copy">
+            Start with Community Edition to block dangerous tool calls inline with static policy and near-zero friction.
+            Move to Enterprise Edition when your organization needs bidirectional inspection, dynamic governance,
+            identity-aware enforcement, and audit-grade telemetry across fleets.
+          </p>
+          <div class="project-meta">
+            <span class="tag">Community &amp; Enterprise</span>
+            <span class="tag">Zero-Trust MCP</span>
+            <span class="tag">Inline stdio Proxy</span>
+            <span class="tag">Policy Enforcement</span>
+            <span class="tag">Audit Telemetry</span>
+          </div>
+          <div class="inline-actions project-actions">
+            <a class="button button--primary" href="https://github.com/Aether-Labs-Studio/mcp-sentinel" target="_blank" rel="noreferrer">Start with Community</a>
+            <a class="button button--ghost" href="mailto:hello@aetherlabsstudio.com?subject=Request%20MCP%20Sentinel%20Enterprise%20Early%20Access">Enterprise coming soon</a>
+          </div>
+          <p class="section-copy">
+            Enterprise capabilities are in active refinement for governed production rollout. Request early access to hear when availability opens.
+          </p>
+          <div class="visual-frame">
+            <div class="visual-frame__head">
+              <p class="kicker">MCP boundary enforcement in motion</p>
+              <span class="visual-frame__status">Inspect inbound calls → stop violations inline → stream trusted telemetry</span>
+            </div>
+            <canvas id="sentinel-canvas" class="project-visual" aria-label="Animated Sentinel transport shield"></canvas>
+          </div>
+          <div class="metric-grid metric-grid--spotlight">
+            <article class="metric">
+              <span class="metric__label">Community starts with</span>
+              <strong class="metric__value">Immediate inline blocking</strong>
+            </article>
+            <article class="metric">
+              <span class="metric__label">Enterprise adds</span>
+              <strong class="metric__value">Governance + DLP + identity</strong>
+            </article>
+            <article class="metric">
+              <span class="metric__label">Business outcome</span>
+              <strong class="metric__value">Safer MCP adoption at scale</strong>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-panel" id="why-sentinel">
+          <div class="section-head">
+            <div class="section-head__row">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M3 12h6"></path><path d="M15 12h6"></path><rect x="9" y="8" width="6" height="8"></rect></svg>
+              </span>
+              <div class="section-title-wrap">
+                <p class="eyebrow">Why Sentinel</p>
+                <h2>MCP becomes safer when the transport itself is treated as the enforcement boundary</h2>
+                <p class="section-copy">
+                  Sentinel wraps the target MCP server as a child process and mediates the stdio channel without forcing
+                  the client or server to change behavior. That placement gives teams a deterministic place to inspect,
+                  deny, audit, and operationalize tool use before damage reaches the backend.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M4 12h16"></path><path d="M12 4v16"></path></svg>
+                </span>
+                <h3>Inline stdio boundary</h3>
+              </div>
+              <p>Sentinel sits transparently between the MCP client and server, preserving the workflow while making stdio itself the security checkpoint.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M5 7h14"></path><path d="M5 12h14"></path><path d="M5 17h9"></path></svg>
+                </span>
+                <h3>Deterministic policy enforcement</h3>
+              </div>
+              <p>Tool names, serialized arguments, blocked paths, and policy violations are evaluated before execution, not after cleanup.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M4 12h5"></path><path d="M15 12h5"></path><circle cx="12" cy="12" r="3"></circle><path d="M12 4v3"></path><path d="M12 17v3"></path></svg>
+                </span>
+                <h3>Operational visibility</h3>
+              </div>
+              <p>Live telemetry, local monitoring, and durable audit logs turn agent tool use into something security teams can actually observe and trust.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-panel" id="community">
+          <div class="section-head">
+            <div class="section-head__row">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M4 12h16"></path><path d="M12 4v16"></path></svg>
+              </span>
+              <div class="section-title-wrap">
+                <p class="eyebrow">Community Edition</p>
+                <h2>Everything technical teams need to put a zero-trust guardrail in front of MCP today</h2>
+                <p class="section-copy">
+                  Community Edition is the immediate-value layer: fast to deploy, easy to reason about, auditable through
+                  static policy, and built to protect real developer workflows without asking teams to rebuild their stack.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="tag-row">
+            <span class="tag">Static rules.json</span>
+            <span class="tag">Blocked tools + paths</span>
+            <span class="tag">Fail-closed startup</span>
+            <span class="tag">Sub-ms latency</span>
+            <span class="tag">Live Monitor</span>
+            <span class="tag">audit.log</span>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M6 6h12v12H6z"></path><path d="M9 9h6v6H9z"></path></svg>
+                </span>
+                <h3>Zero-friction inline deployment</h3>
+              </div>
+              <p>Point Claude Code, Gemini CLI, Cursor, or VS Code at <code>mcp-sentinel</code> and place the proxy in front of the real MCP server without changing the downstream tool.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M5 7h14"></path><path d="M5 12h14"></path><path d="M5 17h10"></path></svg>
+                </span>
+                <h3>Static policy engine</h3>
+              </div>
+              <p><code>~/.sentinel/rules.json</code> lets teams block dangerous tool names and regex-match sensitive paths or payload markers in serialized arguments.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6l-7-3Z"></path><path d="M8 13h8"></path></svg>
+                </span>
+                <h3>Fail-closed protection</h3>
+              </div>
+              <p>If the policy file is missing, malformed, or unsafe, Sentinel refuses to start instead of running unprotected.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M5 12h14"></path><path d="m13 8 4 4-4 4"></path><path d="M5 6h14"></path><path d="M5 18h8"></path></svg>
+                </span>
+                <h3>Pre-execution denial</h3>
+              </div>
+              <p>Blocked <code>tools/call</code> requests never reach the backend. Sentinel answers directly with a JSON-RPC policy error and preserves the system boundary.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M4 12h4"></path><path d="M16 12h4"></path><path d="M12 4v4"></path><path d="M12 16v4"></path><circle cx="12" cy="12" r="4"></circle></svg>
+                </span>
+                <h3>Live Monitor and SSE telemetry</h3>
+              </div>
+              <p>Security-relevant events stream locally through the monitor so operators can see invocations, blocks, and runtime activity while sessions are still live.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M8 7h8"></path><path d="M8 12h8"></path><path d="M8 17h5"></path><path d="M5 4h14v16H5z"></path></svg>
+                </span>
+                <h3>Durable local evidence trail</h3>
+              </div>
+              <p><code>~/.sentinel/audit.log</code> keeps an append-only JSONL record that remains useful after the agent session has ended.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-panel" id="community-value">
+          <div class="section-head">
+            <div class="section-head__row">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M4 12h16"></path><path d="m13 7 5 5-5 5"></path></svg>
+              </span>
+              <div class="section-title-wrap">
+                <p class="eyebrow">Why teams start here</p>
+                <h2>Community gives security and platform teams an adoption path that feels practical, not theoretical</h2>
+              </div>
+            </div>
+          </div>
+          <ul class="system-list">
+            <li>
+              <span class="list-label"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 12h16"></path></svg>Protects existing workflows</span>
+              <span>Sentinel wraps the server teams already use, so developers keep their MCP tools while security gains an enforceable checkpoint.</span>
+            </li>
+            <li>
+              <span class="list-label"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 6h14v12H5z"></path></svg>Easy to audit</span>
+              <span>Static JSON policy, explicit block conditions, and direct JSON-RPC errors make the security model easy to inspect and explain.</span>
+            </li>
+            <li>
+              <span class="list-label"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6l-7-3Z"></path></svg>Safe by default</span>
+              <span>Missing or invalid policy is treated as unacceptable risk, which prevents silent drift into unprotected operation.</span>
+            </li>
+            <li>
+              <span class="list-label"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12"></path><path d="M6 12h12"></path><path d="M6 16h12"></path></svg>Fast enough for real development</span>
+              <span>Go-based transport handling keeps latency low enough for day-to-day agent usage instead of turning protection into developer friction.</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="content-panel" id="enterprise">
+          <div class="section-head">
+            <div class="section-head__row">
+              <span class="icon-badge icon-badge--muted" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M4 12h4l2-3 4 10 2-4h4"></path><path d="M3 6h18"></path><path d="M3 18h18"></path></svg>
+              </span>
+              <div class="section-title-wrap">
+                <p class="eyebrow">Enterprise Edition</p>
+                <h2>When MCP moves into regulated, identity-aware, business-critical environments, Enterprise adds the missing control layer</h2>
+                <p class="section-copy">
+                  Enterprise Edition turns Sentinel from a strong local guardrail into a fleet-wide governance system with
+                  bidirectional inspection, redaction, centralized policy distribution, and operational resilience for
+                  security-sensitive organizations.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge icon-badge--muted" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M4 12h16"></path><path d="M12 4v16"></path><path d="M5 7h14"></path></svg>
+                </span>
+                <h3>Bidirectional inspection</h3>
+              </div>
+              <p>Enterprise inspects both inbound requests and outbound server responses, creating a real security boundary in both directions of the JSON-RPC flow.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge icon-badge--muted" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M5 7h14"></path><path d="M5 12h14"></path><path d="M5 17h8"></path><path d="m16 10 4 4"></path><path d="m20 10-4 4"></path></svg>
+                </span>
+                <h3>DLP-style response redaction</h3>
+              </div>
+              <p>Secrets, API keys, JWTs, private keys, PII, and organization-specific patterns can be redacted before they ever reach the MCP client.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge icon-badge--muted" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6l-7-3Z"></path></svg>
+                </span>
+                <h3>Dynamic policy from Hub</h3>
+              </div>
+              <p>Instead of managing local JSON files machine by machine, administrators can distribute contextual policy from Aether Hub across the fleet.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge icon-badge--muted" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M7 11V8a5 5 0 0 1 10 0v3"></path><rect x="5" y="11" width="14" height="9"></rect><path d="M12 15v2"></path></svg>
+                </span>
+                <h3>Identity-aware enforcement</h3>
+              </div>
+              <p>Hub-connected permissions make it possible to authorize specific tools by user, role, project, or organizational context.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge icon-badge--muted" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M8 7h8"></path><path d="M8 12h8"></path><path d="M8 17h5"></path><path d="M5 4h14v16H5z"></path></svg>
+                </span>
+                <h3>Central audit and SIEM routing</h3>
+              </div>
+              <p>Structured security events can be exported into enterprise logging and SIEM systems so Sentinel fits regulated monitoring programs.</p>
+            </article>
+            <article class="card">
+              <div class="card-head">
+                <span class="icon-badge icon-badge--muted" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" focusable="false"><path d="M4 7h16"></path><path d="M4 12h10"></path><path d="M4 17h16"></path></svg>
+                </span>
+                <h3>Resilient offline posture</h3>
+              </div>
+              <p>If Hub connectivity is interrupted, Sentinel keeps operating with the last valid cached policy instead of dropping the security boundary.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-panel" id="editions">
+          <div class="section-head">
+            <div class="section-head__row">
+              <span class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M4 12h16"></path><path d="M12 4v16"></path></svg>
+              </span>
+              <div class="section-title-wrap">
+                <p class="eyebrow">Choose your rollout path</p>
+                <h2>Community accelerates safe adoption. Enterprise operationalizes MCP security at organizational scale.</h2>
+                <p class="section-copy">
+                  Both editions share the same core principle: the model is never trusted by default. Community gives you
+                  a practical boundary today. Enterprise adds the governance, identity, and compliance layer required for
+                  larger or more regulated deployments.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="edition-grid">
+            <article class="edition-card edition-card--community">
+              <p class="eyebrow">Community Edition</p>
+              <h3>Best for developer adoption, local protection, and proving security value fast</h3>
+              <ul class="feature-list">
+                <li>Transparent inline stdio proxy</li>
+                <li>Static <code>rules.json</code> policy engine</li>
+                <li>Blocked tools and blocked paths</li>
+                <li>Fail-closed startup posture</li>
+                <li>Live Monitor + local SSE telemetry</li>
+                <li>Append-only local audit trail</li>
+              </ul>
+              <div class="inline-actions">
+                <a class="button button--primary" href="https://github.com/Aether-Labs-Studio/mcp-sentinel" target="_blank" rel="noreferrer">Explore Community</a>
+              </div>
+            </article>
+            <article class="edition-card edition-card--enterprise">
+              <p class="eyebrow">Enterprise Edition</p>
+              <h3>Best for governed fleets, sensitive data environments, and enterprise-grade auditability</h3>
+              <ul class="feature-list">
+                <li>Inbound and outbound JSON-RPC inspection</li>
+                <li>DLP-style response redaction</li>
+                <li>Centralized policy distribution from Hub</li>
+                <li>Identity and role-aware enforcement</li>
+                <li>Audit relay into SIEM and security tooling</li>
+                <li>Cached-policy resilience during Hub outages</li>
+              </ul>
+              <div class="inline-actions">
+                <a class="button button--ghost" href="mailto:hello@aetherlabsstudio.com?subject=Request%20MCP%20Sentinel%20Enterprise%20Early%20Access">Request early access</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-panel cta-band" id="next-step">
+          <div class="section-head">
+            <p class="eyebrow">The next step</p>
+            <h2>Put an enforceable zero-trust boundary in front of every MCP workflow you care about</h2>
+            <p class="section-copy">
+              Start with Community to secure real agent workflows now. Move to Enterprise when you need bidirectional
+              inspection, identity-aware control, centralized governance, and audit readiness across teams or fleets.
+            </p>
+          </div>
+          <div class="inline-actions">
+            <a class="button button--primary" href="https://github.com/Aether-Labs-Studio/mcp-sentinel" target="_blank" rel="noreferrer">Explore on GitHub</a>
+            <a class="button button--ghost" href="mailto:hello@aetherlabsstudio.com?subject=Request%20MCP%20Sentinel%20Enterprise%20Early%20Access">Request early access</a>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
